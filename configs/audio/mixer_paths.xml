@@ -146,25 +146,25 @@
 	<ctl name="DMIC4 Switch" value="0" />
 
 	<!-- EQs Filter setting -->
-	<ctl name="EQ1 Coefficients" value="0 0 15 205 4 3 0 204 14 93 253 229 4 10 55 7 9 220 1 12 4 78 63 93 14 133 249 250 4 10 39 131 4 219 5 55 64 0 0 0" />
+	<ctl name="EQ1 Coefficients" value="00 00 0f cd 04 03 00 cc 0e 5d fd e5 04 0a 37 07 09 dc 01 0c 04 4e 3f 5d 0e 85 f9 fa 04 0a 27 83 04 db 05 37 40 00 00 00" />
 	<ctl name="EQ1 B1 Volume" value="12" />
 	<ctl name="EQ1 B2 Volume" value="12" />
 	<ctl name="EQ1 B3 Volume" value="12" />
 	<ctl name="EQ1 B4 Volume" value="0" />
 	<ctl name="EQ1 B5 Volume" value="0" />
-	<ctl name="EQ2 Coefficients" value="0 0 15 205 4 3 0 204 14 93 253 229 4 10 55 7 9 220 1 12 4 78 63 93 14 133 249 250 4 10 39 131 4 219 5 55 64 0 0 0" />
+	<ctl name="EQ2 Coefficients" value="00 00 0f cd 04 03 00 cc 0e 5d fd e5 04 0a 37 07 09 dc 01 0c 04 4e 3f 5d 0e 85 f9 fa 04 0a 27 83 04 db 05 37 40 00 00 00" />
 	<ctl name="EQ2 B1 Volume" value="12" />
 	<ctl name="EQ2 B2 Volume" value="12" />
 	<ctl name="EQ2 B3 Volume" value="12" />
 	<ctl name="EQ2 B4 Volume" value="0" />
 	<ctl name="EQ2 B5 Volume" value="0" />
-	<ctl name="EQ3 Coefficients" value="0 0 15 205 4 3 0 204 14 93 253 229 4 10 55 7 9 220 1 12 4 78 63 93 14 133 249 250 4 10 39 131 4 219 5 55 64 0 0 0" />
+	<ctl name="EQ3 Coefficients" value="00 00 0f cd 04 03 00 cc 0e 5d fd e5 04 0a 37 07 09 dc 01 0c 04 4e 3f 5d 0e 85 f9 fa 04 0a 27 83 04 db 05 37 40 00 00 00" />
 	<ctl name="EQ3 B1 Volume" value="12" />
 	<ctl name="EQ3 B2 Volume" value="12" />
 	<ctl name="EQ3 B3 Volume" value="12" />
 	<ctl name="EQ3 B4 Volume" value="1" />
 	<ctl name="EQ3 B5 Volume" value="2" />
-	<ctl name="EQ4 Coefficients" value="0 0 15 205 4 3 0 204 14 93 253 229 4 10 55 7 9 220 1 12 4 78 63 93 14 133 249 250 4 10 39 131 4 219 5 55 64 0 0 0" />
+	<ctl name="EQ4 Coefficients" value="00 00 0f cd 04 03 00 cc 0e 5d fd e5 04 0a 37 07 09 dc 01 0c 04 4e 3f 5d 0e 85 f9 fa 04 0a 27 83 04 db 05 37 40 00 00 00" />
 	<ctl name="EQ4 B1 Volume" value="12" />
 	<ctl name="EQ4 B2 Volume" value="12" />
 	<ctl name="EQ4 B3 Volume" value="12" />
@@ -4885,13 +4885,13 @@
 
 	<!-- EVS Input volume -->
 	<path name="gain-volte_cp_evs-handset-mic">
-		<ctl name="EQ1 Coefficients" value="0 0 15 205 4 3 0 204 14 93 253 229 4 10 55 7 9 220 1 12 4 78 63 93 14 133 249 250 4 10 39 131 4 219 5 55 64 0 0 0" />
+		<ctl name="EQ1 Coefficients" value="00 00 0f cd 04 03 00 cc 0e 5d fd e5 04 0a 37 07 09 dc 01 0c 04 4e 3f 5d 0e 85 f9 fa 04 0a 27 83 04 db 05 37 40 00 00 00" />
 		<ctl name="EQ1 B1 Volume" value="12" />
 		<ctl name="EQ1 B2 Volume" value="12" />
 		<ctl name="EQ1 B3 Volume" value="12" />
 		<ctl name="EQ1 B4 Volume" value="0" />
 		<ctl name="EQ1 B5 Volume" value="0" />
-		<ctl name="EQ2 Coefficients" value="0 0 15 205 4 3 0 204 14 93 253 229 4 10 55 7 9 220 1 12 4 78 63 93 14 133 249 250 4 10 39 131 4 219 5 55 64 0 0 0" />
+		<ctl name="EQ2 Coefficients" value="00 00 0f cd 04 03 00 cc 0e 5d fd e5 04 0a 37 07 09 dc 01 0c 04 4e 3f 5d 0e 85 f9 fa 04 0a 27 83 04 db 05 37 40 00 00 00" />
 		<ctl name="EQ2 B1 Volume" value="12" />
 		<ctl name="EQ2 B2 Volume" value="12" />
 		<ctl name="EQ2 B3 Volume" value="12" />
@@ -4902,13 +4902,13 @@
 	</path>
 
 	<path name="gain-volte_cp_evs-speaker-mic">
-		<ctl name="EQ3 Coefficients" value="0 0 15 205 4 3 0 204 14 93 253 229 4 10 55 7 9 220 1 12 4 78 63 93 14 133 249 250 4 10 39 131 4 219 5 55 64 0 0 0" />
+		<ctl name="EQ3 Coefficients" value="00 00 0f cd 04 03 00 cc 0e 5d fd e5 04 0a 37 07 09 dc 01 0c 04 4e 3f 5d 0e 85 f9 fa 04 0a 27 83 04 db 05 37 40 00 00 00" />
 		<ctl name="EQ3 B1 Volume" value="12" />
 		<ctl name="EQ3 B2 Volume" value="12" />
 		<ctl name="EQ3 B3 Volume" value="12" />
 		<ctl name="EQ3 B4 Volume" value="1" />
 		<ctl name="EQ3 B5 Volume" value="0" />
-		<ctl name="EQ4 Coefficients" value="0 0 15 205 4 3 0 204 14 93 253 229 4 10 55 7 9 220 1 12 4 78 63 93 14 133 249 250 4 10 39 131 4 219 5 55 64 0 0 0" />
+		<ctl name="EQ4 Coefficients" value="00 00 0f cd 04 03 00 cc 0e 5d fd e5 04 0a 37 07 09 dc 01 0c 04 4e 3f 5d 0e 85 f9 fa 04 0a 27 83 04 db 05 37 40 00 00 00" />
 		<ctl name="EQ4 B1 Volume" value="12" />
 		<ctl name="EQ4 B2 Volume" value="12" />
 		<ctl name="EQ4 B3 Volume" value="12" />
@@ -4923,13 +4923,13 @@
 	</path>
 
 	<path name="gain-volte_cp_evs-dex-speaker-mic">
-		<ctl name="EQ3 Coefficients" value="0 0 15 205 4 3 0 204 14 93 253 229 4 10 55 7 9 220 1 12 4 78 63 93 14 133 249 250 4 10 39 131 4 219 5 55 64 0 0 0" />
+		<ctl name="EQ3 Coefficients" value="00 00 0f cd 04 03 00 cc 0e 5d fd e5 04 0a 37 07 09 dc 01 0c 04 4e 3f 5d 0e 85 f9 fa 04 0a 27 83 04 db 05 37 40 00 00 00" />
 		<ctl name="EQ3 B1 Volume" value="12" />
 		<ctl name="EQ3 B2 Volume" value="12" />
 		<ctl name="EQ3 B3 Volume" value="12" />
 		<ctl name="EQ3 B4 Volume" value="1" />
 		<ctl name="EQ3 B5 Volume" value="0" />
-		<ctl name="EQ4 Coefficients" value="0 0 15 205 4 3 0 204 14 93 253 229 4 10 55 7 9 220 1 12 4 78 63 93 14 133 249 250 4 10 39 131 4 219 5 55 64 0 0 0" />
+		<ctl name="EQ4 Coefficients" value="00 00 0f cd 04 03 00 cc 0e 5d fd e5 04 0a 37 07 09 dc 01 0c 04 4e 3f 5d 0e 85 f9 fa 04 0a 27 83 04 db 05 37 40 00 00 00" />
 		<ctl name="EQ4 B1 Volume" value="12" />
 		<ctl name="EQ4 B2 Volume" value="12" />
 		<ctl name="EQ4 B3 Volume" value="12" />
@@ -4949,13 +4949,13 @@
 	</path>
 
 	<path name="gain-volte_cp_evs-headphone-mic">
-		<ctl name="EQ1 Coefficients" value="0 0 15 205 4 3 0 204 14 93 253 229 4 10 55 7 9 220 1 12 4 78 63 93 14 133 249 250 4 10 39 131 4 219 5 55 64 0 0 0" />
+		<ctl name="EQ1 Coefficients" value="00 00 0f cd 04 03 00 cc 0e 5d fd e5 04 0a 37 07 09 dc 01 0c 04 4e 3f 5d 0e 85 f9 fa 04 0a 27 83 04 db 05 37 40 00 00 00" />
 		<ctl name="EQ1 B1 Volume" value="12" />
 		<ctl name="EQ1 B2 Volume" value="12" />
 		<ctl name="EQ1 B3 Volume" value="12" />
 		<ctl name="EQ1 B4 Volume" value="0" />
 		<ctl name="EQ1 B5 Volume" value="0" />
-		<ctl name="EQ2 Coefficients" value="0 0 15 205 4 3 0 204 14 93 253 229 4 10 55 7 9 220 1 12 4 78 63 93 14 133 249 250 4 10 39 131 4 219 5 55 64 0 0 0" />
+		<ctl name="EQ2 Coefficients" value="00 00 0f cd 04 03 00 cc 0e 5d fd e5 04 0a 37 07 09 dc 01 0c 04 4e 3f 5d 0e 85 f9 fa 04 0a 27 83 04 db 05 37 40 00 00 00" />
 		<ctl name="EQ2 B1 Volume" value="12" />
 		<ctl name="EQ2 B2 Volume" value="12" />
 		<ctl name="EQ2 B3 Volume" value="12" />
@@ -4973,13 +4973,13 @@
 
 	<!-- EVS VT Input volume -->
 	<path name="gain-volte_vt_cp_evs-handset-mic">
-		<ctl name="EQ1 Coefficients" value="0 0 15 205 4 3 0 204 14 93 253 229 4 10 55 7 9 220 1 12 4 78 63 93 14 133 249 250 4 10 39 131 4 219 5 55 64 0 0 0" />
+		<ctl name="EQ1 Coefficients" value="00 00 0f cd 04 03 00 cc 0e 5d fd e5 04 0a 37 07 09 dc 01 0c 04 4e 3f 5d 0e 85 f9 fa 04 0a 27 83 04 db 05 37 40 00 00 00" />
 		<ctl name="EQ1 B1 Volume" value="12" />
 		<ctl name="EQ1 B2 Volume" value="12" />
 		<ctl name="EQ1 B3 Volume" value="12" />
 		<ctl name="EQ1 B4 Volume" value="0" />
 		<ctl name="EQ1 B5 Volume" value="0" />
-		<ctl name="EQ2 Coefficients" value="0 0 15 205 4 3 0 204 14 93 253 229 4 10 55 7 9 220 1 12 4 78 63 93 14 133 249 250 4 10 39 131 4 219 5 55 64 0 0 0" />
+		<ctl name="EQ2 Coefficients" value="00 00 0f cd 04 03 00 cc 0e 5d fd e5 04 0a 37 07 09 dc 01 0c 04 4e 3f 5d 0e 85 f9 fa 04 0a 27 83 04 db 05 37 40 00 00 00" />
 		<ctl name="EQ2 B1 Volume" value="12" />
 		<ctl name="EQ2 B2 Volume" value="12" />
 		<ctl name="EQ2 B3 Volume" value="12" />
@@ -4990,13 +4990,13 @@
 	</path>
 
 	<path name="gain-volte_vt_cp_evs-speaker-mic">
-		<ctl name="EQ3 Coefficients" value="0 0 15 205 4 3 0 204 14 93 253 229 4 10 55 7 9 220 1 12 4 78 63 93 14 133 249 250 4 10 39 131 4 219 5 55 64 0 0 0" />
+		<ctl name="EQ3 Coefficients" value="00 00 0f cd 04 03 00 cc 0e 5d fd e5 04 0a 37 07 09 dc 01 0c 04 4e 3f 5d 0e 85 f9 fa 04 0a 27 83 04 db 05 37 40 00 00 00" />
 		<ctl name="EQ3 B1 Volume" value="12" />
 		<ctl name="EQ3 B2 Volume" value="12" />
 		<ctl name="EQ3 B3 Volume" value="12" />
 		<ctl name="EQ3 B4 Volume" value="1" />
 		<ctl name="EQ3 B5 Volume" value="0" />
-		<ctl name="EQ4 Coefficients" value="0 0 15 205 4 3 0 204 14 93 253 229 4 10 55 7 9 220 1 12 4 78 63 93 14 133 249 250 4 10 39 131 4 219 5 55 64 0 0 0" />
+		<ctl name="EQ4 Coefficients" value="00 00 0f cd 04 03 00 cc 0e 5d fd e5 04 0a 37 07 09 dc 01 0c 04 4e 3f 5d 0e 85 f9 fa 04 0a 27 83 04 db 05 37 40 00 00 00" />
 		<ctl name="EQ4 B1 Volume" value="12" />
 		<ctl name="EQ4 B2 Volume" value="12" />
 		<ctl name="EQ4 B3 Volume" value="12" />
@@ -5011,13 +5011,13 @@
 	</path>
 
 	<path name="gain-volte_vt_cp_evs-dex-speaker-mic">
-		<ctl name="EQ3 Coefficients" value="0 0 15 205 4 3 0 204 14 93 253 229 4 10 55 7 9 220 1 12 4 78 63 93 14 133 249 250 4 10 39 131 4 219 5 55 64 0 0 0" />
+		<ctl name="EQ3 Coefficients" value="00 00 0f cd 04 03 00 cc 0e 5d fd e5 04 0a 37 07 09 dc 01 0c 04 4e 3f 5d 0e 85 f9 fa 04 0a 27 83 04 db 05 37 40 00 00 00" />
 		<ctl name="EQ3 B1 Volume" value="12" />
 		<ctl name="EQ3 B2 Volume" value="12" />
 		<ctl name="EQ3 B3 Volume" value="12" />
 		<ctl name="EQ3 B4 Volume" value="1" />
 		<ctl name="EQ3 B5 Volume" value="0" />
-		<ctl name="EQ4 Coefficients" value="0 0 15 205 4 3 0 204 14 93 253 229 4 10 55 7 9 220 1 12 4 78 63 93 14 133 249 250 4 10 39 131 4 219 5 55 64 0 0 0" />
+		<ctl name="EQ4 Coefficients" value="00 00 0f cd 04 03 00 cc 0e 5d fd e5 04 0a 37 07 09 dc 01 0c 04 4e 3f 5d 0e 85 f9 fa 04 0a 27 83 04 db 05 37 40 00 00 00" />
 		<ctl name="EQ4 B1 Volume" value="12" />
 		<ctl name="EQ4 B2 Volume" value="12" />
 		<ctl name="EQ4 B3 Volume" value="12" />
@@ -5037,13 +5037,13 @@
 	</path>
 
 	<path name="gain-volte_vt_cp_evs-headphone-mic">
-		<ctl name="EQ1 Coefficients" value="0 0 15 205 4 3 0 204 14 93 253 229 4 10 55 7 9 220 1 12 4 78 63 93 14 133 249 250 4 10 39 131 4 219 5 55 64 0 0 0" />
+		<ctl name="EQ1 Coefficients" value="00 00 0f cd 04 03 00 cc 0e 5d fd e5 04 0a 37 07 09 dc 01 0c 04 4e 3f 5d 0e 85 f9 fa 04 0a 27 83 04 db 05 37 40 00 00 00" />
 		<ctl name="EQ1 B1 Volume" value="12" />
 		<ctl name="EQ1 B2 Volume" value="12" />
 		<ctl name="EQ1 B3 Volume" value="12" />
 		<ctl name="EQ1 B4 Volume" value="0" />
 		<ctl name="EQ1 B5 Volume" value="0" />
-		<ctl name="EQ2 Coefficients" value="0 0 15 205 4 3 0 204 14 93 253 229 4 10 55 7 9 220 1 12 4 78 63 93 14 133 249 250 4 10 39 131 4 219 5 55 64 0 0 0" />
+		<ctl name="EQ2 Coefficients" value="00 00 0f cd 04 03 00 cc 0e 5d fd e5 04 0a 37 07 09 dc 01 0c 04 4e 3f 5d 0e 85 f9 fa 04 0a 27 83 04 db 05 37 40 00 00 00" />
 		<ctl name="EQ2 B1 Volume" value="12" />
 		<ctl name="EQ2 B2 Volume" value="12" />
 		<ctl name="EQ2 B3 Volume" value="12" />
